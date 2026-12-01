@@ -94,20 +94,6 @@ description: "Open Case Studies funded by the Bloomberg American Health Initiati
   font-weight: 600;
   color: #003366;
 }
-.coming-soon-box {
-  background: #f0f4f8;
-  border: 1.5px dashed #003366;
-  border-radius: 8px;
-  padding: 28px 32px;
-  text-align: center;
-  color: #555;
-  margin-top: 16px;
-}
-.coming-soon-box h3 {
-  color: #003366;
-  font-size: 1.4rem;
-  margin: 0 0 10px 0;
-}
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
