@@ -163,7 +163,7 @@ Bio-OCS Case-a-thon, Moffitt Cancer Center & Research Institute, Tampa, Florida 
 <div class="year-label">Oct 27, 2026</div>
 <ul class="year-talks">
 <li>
-Online Workshop: Version Control [<a href="https://www.opencasestudies.org/events/2026-10-27-online-workshop-version-control.html">Learn more</a>]
+Online Workshop: Version Control [<a href="https://www.opencasestudies.org/events/2026-10-27-online-workshop-version-control.html">Learn more</a>] [<a href="https://youtu.be/LlNLK8FIxko">Workshop recording</a>]
 </li>
 </ul>
 </div>
