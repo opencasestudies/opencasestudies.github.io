@@ -426,3 +426,21 @@ a:hover { text-decoration: none; }
     grid-auto-columns: minmax(260px, 88%);
   }
 }
+
+
+/* Coming soon box */
+.coming-soon-box {
+  background: #f0f7f4;
+  border: 1.5px dashed #1a7a4a;
+  border-radius: 8px;
+  padding: 4px 32px;
+  text-align: center;
+  color: #555;
+  margin: 1px 0;
+}
+.coming-soon-box h3 {
+  color: #1a7a4a;
+  font-size: 1.4rem;
+  margin: 10px 0 10px 0 !important;
+  padding-top: 0 !important;
+}
