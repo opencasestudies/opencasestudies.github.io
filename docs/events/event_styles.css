@@ -38,7 +38,7 @@
   color: white;
 }
 
-.coming-soon-box {
+.ai-attr-box {
   background: #f0f7f4;
   border: 1.5px dashed #1a7a4a;
   border-radius: 8px;
@@ -46,13 +46,7 @@
   text-align: center;
   color: #555;
   margin: 1px 0;
-}
-
-.coming-soon-box h3 {
-  color: #1a7a4a;
-  font-size: 1rem;
-  margin: 10px 0 10px 0 !important;
-  padding-top: 0 !important;
+  margin-top: 2em;
 }
 
 .ai-attr-container {
