@@ -1,0 +1,63 @@
+---
+output:
+  html_document:
+    css: event_styles.css
+---
+
+<!-- NOTE: Event pages must be rendered as HTML manually and committed directly, they are not automatically rendered! -->
+
+<a href="../events.html" class="back-button">← Back to Events</a>
+
+<img src="../resources/bio_ocs_logo.png" alt="BioOCS logo" style="max-width: 320px; margin-bottom: 24px; display: block;">
+
+# Bio-OCS Reproducible Science Case-a-thon
+
+* [**APPLY / REGISTER HERE!**](https://forms.cloud.microsoft/r/cBe4KRduB9)
+* **February 3-4, 2027**, 9:00AM - 4:30PM - [Full Schedule](https://docs.google.com/document/d/1N8csdaComjyBn2ldpZ5J3LNrN3louDJw_NIwcF5Xgnw/edit?usp=sharing)
+* **Moffitt Cancer Center & Research Institute**, Tampa, FL
+
+## Overview
+
+The Bio-OCS Case-a-thon is a series of reproducibility and technical best practices workshops and instructor-supported independent work. We aim to help you with your current projects during independent work time.  
+
+The Case-a-thon includes topics in:  
+
+* Version Control  
+* Collaborative Science & Code Review  
+* Software Containers  
+* Ethical Data Handling and Code Transparency    
+* Creating Case Studies to Communicate, Archive, and Share Your Work  
+
+## Intended audience
+
+This workshop is intended for biomedical researchers who wish to expand their data science skillset to version control, containers, ethical data handling, responsible conduct of research, and science communication.
+
+## Logistics
+
+### Application review
+
+Applications will be reviewed as they are received. We are able to sponsor some participants but space and travel support, including local transportation, flights, hotels, etc. may be limited. Preference may be given to applicants who can attend the full two days. We will confirm your application within 10 days of application; if you have not heard back, please contact us at bioocs@fredhutch.org.
+
+Please feel free to reach out to bioocs@fredhutch.org with any questions or scheduling concerns.
+
+### Materials
+
+You will need a laptop to participate in the Case-a-thon. 
+
+### Travel
+
+Our program sponsors travel for some participants. Space and travel support, including local transportation, flights, hotels, etc. may be limited. Please reach out to us if you have questions about eligibility for travel sponsorship at bioocs@fredhutch.org.
+
+_Note that because we operate under a federal grant, we are not able to support air travel for participants living outside of the United States._
+
+### Meals
+
+ Breakfast and lunch are included! There is also an optional group dinner on February 3rd.
+
+### Accommodations
+
+Have questions about accommodations or accessibility? Please message us at bioocs@fredhutch.org.
+
+
+
+<!-- AI Attribution if relevant -->
